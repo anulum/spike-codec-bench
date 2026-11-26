@@ -14,5 +14,9 @@ SPIKE-CODEC-BENCH — repository foundation
 
 - Align the development lock and six workflow bootstraps with uv 0.13.4, certifi 2026.10.19 and virtualenv 21.14.9. Keep the existing local Python build distinct from the newer build selected during a fresh bootstrap.
 
+### Security
+
+- The development lock moves virtualenv to 21.14.13, which fixes PYSEC-2026-4402 (GHSA-cx6f-vjhg-g3cc, CVE-2026-115586): its bash activation script could copy an unescaped `--prompt` value into PS1. virtualenv is a transitive development tool only. The dependency receipt records the new wheel, its metadata and the dependency edge that selects it, and every pinned digest follows the changed files. No other package moves.
+
 - Add architecture-only repository validation tools, dedicated tests, documentation and workflow definitions for qualification.
 - Define the codec-measurement boundary with no implemented runtime capabilities or qualified benchmark claims.
