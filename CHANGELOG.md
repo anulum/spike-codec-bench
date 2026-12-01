@@ -20,3 +20,7 @@ SPIKE-CODEC-BENCH — repository foundation
 
 - Add architecture-only repository validation tools, dedicated tests, documentation and workflow definitions for qualification.
 - Define the codec-measurement boundary with no implemented runtime capabilities or qualified benchmark claims.
+
+### Changed
+
+- The open Dependabot updates are adopted: the development lock moves coverage to 7.17.3, markdown to 3.11.3, mypy to 2.4.1, pre-commit to 4.7.0 and uv to 0.13.10 and adds ast-serialize 0.13.1; the rejection lock moves coverage to 7.17.3; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5; CI installs uv 0.13.10, the locked version. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
