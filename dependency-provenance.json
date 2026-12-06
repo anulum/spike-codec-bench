@@ -275,7 +275,7 @@
         {
           "requirement": "filelock>=3.8.0 ; extra == 'filecache'",
           "selected_name": "filelock",
-          "selected_version": "4.2.1"
+          "selected_version": "4.3.0"
         }
       ],
       "active_extras": [
@@ -699,11 +699,9 @@
     {
       "active_dependencies": [],
       "active_extras": [],
-      "installed_metadata_path": "filelock-4.2.1.dist-info/METADATA",
-      "installed_metadata_sha256": "bfaf7126025d4e55327f6d9497b754e469b5ce54224d46e6118150dd13598037",
-      "licence_classifiers": [
-        "License :: OSI Approved :: MIT License"
-      ],
+      "installed_metadata_path": "filelock-4.3.0.dist-info/METADATA",
+      "installed_metadata_sha256": "2c065c60af9331d77ce8ba03ec443eea00a2b6d93cf69fc92f17fbf587cdbf9f",
+      "licence_classifiers": [],
       "licence_expression": "MIT",
       "licence_label": null,
       "name": "filelock",
@@ -712,14 +710,14 @@
       "requires_python": ">=3.11",
       "role": "transitive",
       "source_artifact": {
-        "bytes": 162455,
-        "filename": "filelock-4.2.1-py3-none-any.whl",
+        "bytes": 244553,
+        "filename": "filelock-4.3.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "7be2662e9e826b9bba28afc0f843a123280d799a2ea44bb5d35ccec67905ae44",
-        "url": "https://files.pythonhosted.org/packages/28/00/db89d339bc4ecdc8087fa7b8607ba22ffc27bf96286f340c9620bea428b3/filelock-4.2.1-py3-none-any.whl"
+        "sha256": "f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979",
+        "url": "https://files.pythonhosted.org/packages/68/66/870b527908a06c7ec0e91239bd2c4d0bb22921efd4f915428b4e47d461a6/filelock-4.3.0-py3-none-any.whl"
       },
-      "source_metadata_observation_sha256": "35f3d4d479b6474707865374ac05f198ed4cd1befe968703262e4729a28bce85",
-      "version": "4.2.1"
+      "source_metadata_observation_sha256": "2572c0ee303ce6993c9a67c6172192c8ad53a18322d2d2870edbcc42fa4d2964",
+      "version": "4.3.0"
     },
     {
       "active_dependencies": [],
@@ -2776,7 +2774,7 @@
         {
           "requirement": "filelock>=3.15.4",
           "selected_name": "filelock",
-          "selected_version": "4.2.1"
+          "selected_version": "4.3.0"
         }
       ],
       "active_extras": [],
@@ -3608,7 +3606,7 @@
         {
           "requirement": "filelock<5,>=3.24.2; python_version >= '3.10'",
           "selected_name": "filelock",
-          "selected_version": "4.2.1"
+          "selected_version": "4.3.0"
         },
         {
           "requirement": "packaging>=26.3",
@@ -3772,7 +3770,7 @@
       "native-tool-provenance.json": "29c7c0392939e438588fbed3098c6661a1004c51160e47420e4891af83a4b048",
       "pyproject.toml": "87ac0767753754a43950c96ac9d61b626ee8c3f3cd72804cf3abd36f0ca0f7fc",
       "requirements-dev.in": "52c46b47405fe8f316eed6b0b6e7f0b14b136731511c5b5bfa17675ab65df671",
-      "requirements-dev.txt": "f6dfe81ed479a0f3cea03155a574ed847c9869fbad54a29d76239fbba4805c56",
+      "requirements-dev.txt": "51d0887d876258462f2ea276afc97455f8f352aecf8faf791a97ab50a5cfa3ff",
       "requirements-rejection.in": "0921b0fe56dde953762d6dd482810569adb898c0fba2b6443daed89ba77b506c",
       "requirements-rejection.txt": "0fb2fc0731bb31249d5eeb2a369d2636986ea5f286cd1e175fc49317b30a7fb8",
       "workflow-provenance.json": "a4416c3340e2d7a45217504ba3e3ac54f606bc831d7382e21795514c35d364a4"
@@ -3797,7 +3795,7 @@
       "defusedxml-0.7.1.dist-info/METADATA": "369d3cef64870daf849fba711cb8d05a7efe3c8d9ab0f763adc34079fe378bb1",
       "distlib-0.4.3.dist-info/METADATA": "6c988f8c23faa0ef8734f6863b32976d65f5851333161e8a8df3d80fc57e080d",
       "execnet-2.1.2.dist-info/METADATA": "7343015d62b2eaa1841ec06a7c7c132aeb482921f73ab6e0fd18331495684c61",
-      "filelock-4.2.1.dist-info/METADATA": "bfaf7126025d4e55327f6d9497b754e469b5ce54224d46e6118150dd13598037",
+      "filelock-4.3.0.dist-info/METADATA": "2c065c60af9331d77ce8ba03ec443eea00a2b6d93cf69fc92f17fbf587cdbf9f",
       "fqdn-1.6.0.dist-info/METADATA": "3baa3c9f310023b1ea28d08f35a2179ca4dd624149902d0e0dbdd68dcac58db0",
       "ghp_import-2.1.0.dist-info/METADATA": "3c2ad89834c9d978c8b94918337dddd6df05bdaf79486d94a61bcdfadf5beb2f",
       "griffelib-2.3.0.dist-info/METADATA": "66d575ce43e8872523e16f662dbf8c626cfb213485cbe1d7cfeb53f8ccffa7f4",

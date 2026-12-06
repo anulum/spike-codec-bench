@@ -20,6 +20,7 @@ SPIKE-CODEC-BENCH — repository foundation
 
 - Add architecture-only repository validation tools, dedicated tests, documentation and workflow definitions for qualification.
 - Define the codec-measurement boundary with no implemented runtime capabilities or qualified benchmark claims.
+- The development lock moves filelock from 4.2.1 to 4.3.0, which fixes the 30 security advisories pip-audit reports for 4.2.1 (filelock is a development tool dependency). The dependency receipt records what moved, and every pinned digest follows the changed files.
 
 ### Changed
 
