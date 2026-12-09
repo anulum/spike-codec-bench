@@ -20,6 +20,7 @@ SPIKE-CODEC-BENCH — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/spike-codec-bench)](https://api.reuse.software/info/github.com/anulum/spike-codec-bench)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17642/badge)](https://www.bestpractices.dev/projects/17642)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24989172.svg)](https://doi.org/10.5281/zenodo.24989172)
 
 Spike Codec Bench is being built to measure the payload size, distortion, encode/decode latency and memory cost of spike-compression codecs under explicit source and measurement protocols. This checkout currently contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed benchmark package, executable codec runner, public benchmark command or measured benchmark result.
 
@@ -43,7 +44,7 @@ Use the development environment described in [Contributing](CONTRIBUTING.md). Th
 
 ## Documentation and support
 
-[Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff) describe this checkout's boundaries. No hosted service, package release, DOI or performance advantage is claimed.
+[Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff) describe this checkout's boundaries. No hosted service, package release or performance advantage is claimed.
 
 ## Licence
 
